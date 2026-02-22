@@ -25,4 +25,5 @@ class Persona{
 	void leer();
 	void actualizar();
 	void borrar();
+	
 };
